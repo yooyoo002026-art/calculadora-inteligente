@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Calculadora calorías diarias</title>
+
+<meta name="description"
+content="Calcula calorías necesarias.">
+
+<meta name="viewport"
+content="width=device-width,initial-scale=1">
+
+</head>
+
+
+<body>
+
+
+<h1>Calculadora calorías diarias</h1>
+
+
+<p>Calcula calorías necesarias.</p>
+
+
+<label>Valor 1</label>
+
+<input id="v1">
+
+
+<label>Valor 2</label>
+
+<input id="v2">
+
+
+<button onclick="calc()">Calcular</button>
+
+
+<div id="r"></div>
+
+
+<script>
+
+function calc(){
+
+let a=document.getElementById("v1").value
+
+let b=document.getElementById("v2").value
+
+document.getElementById("r").innerHTML=
+
+a/b
+
+}
+
+</script>
+
+
+<footer>
+
+<p>
+
+Calculadora Inteligente LATAM
+
+</p>
+
+</footer>
+
+
+</body>
+
+</html>

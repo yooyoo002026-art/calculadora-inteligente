@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Calculadora amortización préstamo</title>
+
+<meta name="description"
+content="Calcula amortización préstamo.">
+
+<meta name="viewport"
+content="width=device-width,initial-scale=1">
+
+</head>
+
+
+<body>
+
+
+<h1>Calculadora amortización préstamo</h1>
+
+
+<p>Calcula amortización préstamo.</p>
+
+
+<label>Valor 1</label>
+
+<input id="v1">
+
+
+<label>Valor 2</label>
+
+<input id="v2">
+
+
+<button onclick="calc()">Calcular</button>
+
+
+<div id="r"></div>
+
+
+<script>
+
+function calc(){
+
+let a=document.getElementById("v1").value
+
+let b=document.getElementById("v2").value
+
+document.getElementById("r").innerHTML=
+
+a/b
+
+}
+
+</script>
+
+
+<footer>
+
+<p>
+
+Calculadora Inteligente LATAM
+
+</p>
+
+</footer>
+
+
+</body>
+
+</html>

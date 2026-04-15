@@ -1,0 +1,28 @@
+[
+{
+"cluster":"electricidad",
+"slug":"caida-tension-cable",
+"title":"Calculadora de caída de tensión en cables eléctricos online gratis",
+"h1":"Calculadora de caída de tensión en cables eléctricos",
+"description":"Calcula fácilmente la caída de tensión en cables eléctricos para instalaciones residenciales, comerciales e industriales en Latinoamérica.",
+"keyword":"caída de tensión en cables eléctricos"
+},
+
+{
+"cluster":"electricidad",
+"slug":"corriente-monofasica",
+"title":"Calculadora de corriente monofásica online gratis",
+"h1":"Calculadora de corriente monofásica",
+"description":"Calcula corriente monofásica fácilmente para instalaciones eléctricas residenciales y comerciales en LATAM.",
+"keyword":"corriente monofásica"
+},
+
+{
+"cluster":"electricidad",
+"slug":"potencia-electrica",
+"title":"Calculadora de potencia eléctrica online gratis",
+"h1":"Calculadora de potencia eléctrica",
+"description":"Calcula potencia eléctrica en watts, volts y amperes fácilmente con esta herramienta profesional.",
+"keyword":"potencia eléctrica"
+}
+]
