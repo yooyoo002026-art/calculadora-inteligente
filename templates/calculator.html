@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>{{title}}</title>
+
+<meta name="description" content="{{description}}">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link rel="canonical"
+href="https://calculadora-inteligente.pages.dev/{{cluster}}/{{slug}}.html">
+
+
+<script type="application/ld+json">
+
+{
+"@context":"https://schema.org",
+"@type":"WebPage",
+"name":"{{title}}",
+"description":"{{description}}",
+"url":"https://calculadora-inteligente.pages.dev/{{cluster}}/{{slug}}.html"
+}
+
+</script>
+
+
+<script type="application/ld+json">
+
+{
+"@context":"https://schema.org",
+"@type":"SoftwareApplication",
+"name":"{{title}}",
+"applicationCategory":"Calculator",
+"operatingSystem":"Any"
+}
+
+</script>
+
+
+<script type="application/ld+json">
+
+{
+"@context":"https://schema.org",
+"@type":"FAQPage",
+"mainEntity":[
+{
+"@type":"Question",
+"name":"¿Esta calculadora es precisa?",
+"acceptedAnswer":{
+"@type":"Answer",
+"text":"Permite obtener estimaciones técnicas confiables utilizadas en cálculos eléctricos estándar."
+}
+},
+{
+"@type":"Question",
+"name":"¿Funciona en Latinoamérica?",
+"acceptedAnswer":{
+"@type":"Answer",
+"text":"Sí, está optimizada para condiciones técnicas utilizadas en Latinoamérica."
+}
+}
+]
+}
+
+</script>
+
+
+<style>
+
+body{
+font-family:system-ui;
+max-width:900px;
+margin:auto;
+padding:25px;
+background:#f8fafc;
+line-height:1.7;
+}
+
+nav{
+font-size:14px;
+margin-bottom:20px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:14px;
+box-shadow:0 6px 14px rgba(0,0,0,.05);
+margin-bottom:25px;
+}
+
+button{
+background:#2563eb;
+color:white;
+border:none;
+padding:14px;
+width:100%;
+border-radius:10px;
+font-weight:bold;
+cursor:pointer;
+}
+
+.resultado{
+margin-top:20px;
+font-size:22px;
+font-weight:bold;
+color:#2563eb;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<a href="/">Inicio</a> ›
+
+<a href="/{{cluster}}/">Calculadoras {{cluster}}</a> ›
+
+{{keyword}}
+
+</nav>
+
+
+<h1>{{h1}}</h1>
+
+
+<section class="card">
+
+<h2>Calculadora {{keyword}}</h2>
+
+<input id="v1" placeholder="Valor 1">
+
+<input id="v2" placeholder="Valor 2">
+
+<button onclick="calc()">Calcular</button>
+
+<div id="resultado" class="resultado">
+
+Introduce valores
+
+</div>
+
+</section>
+
+
+<script>
+
+function calc(){
+
+let a=parseFloat(v1.value)
+let b=parseFloat(v2.value)
+
+if(!a||!b){
+
+resultado.innerHTML="Introduce valores válidos"
+return
+
+}
+
+resultado.innerHTML="Resultado estimado: "+(a/b).toFixed(2)
+
+}
+
+</script>
+
+
+<section class="card">
+
+<h2>Ejemplo práctico</h2>
+
+Si introduces 220V y 10A obtendrás un resultado útil para dimensionamiento preliminar en instalaciones eléctricas reales.
+
+</section>
+
+
+<section class="card">
+
+<h2>Tabla de referencia rápida</h2>
+
+<table>
+
+<tr>
+<th>Aplicación</th>
+<th>Uso</th>
+</tr>
+
+<tr>
+<td>Residencial</td>
+<td>Instalaciones domésticas</td>
+</tr>
+
+<tr>
+<td>Comercial</td>
+<td>Locales</td>
+</tr>
+
+<tr>
+<td>Industrial</td>
+<td>Cargas altas</td>
+</tr>
+
+</table>
+
+</section>
+
+
+<section class="card">
+
+<h2>Errores comunes</h2>
+
+<ul>
+
+<li>No validar unidades</li>
+<li>No considerar pérdidas eléctricas</li>
+<li>No verificar normativa local</li>
+
+</ul>
+
+</section>
+
+
+<footer>
+
+© Calculadora Inteligente LATAM
+
+</footer>
+
+
+</body>
+
+</html>

@@ -1,0 +1,11 @@
+{
+"name": "calculadora-inteligente",
+"version": "1.0.0",
+"description": "Programmatic SEO Calculadoras LATAM",
+"main": "generator.js",
+"scripts": {
+"generate": "node generator.js"
+},
+"author": "Calculadora Inteligente",
+"license": "MIT"
+}
